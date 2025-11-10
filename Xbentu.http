@@ -1,0 +1,6 @@
+@Xbentu_HostAddress = http://localhost:5118
+
+GET {{Xbentu_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

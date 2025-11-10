@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Xbentu", "Xbentu.csproj", "{7469C6C2-60BA-67E6-46E3-150CF5AFD16D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7469C6C2-60BA-67E6-46E3-150CF5AFD16D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7469C6C2-60BA-67E6-46E3-150CF5AFD16D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7469C6C2-60BA-67E6-46E3-150CF5AFD16D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7469C6C2-60BA-67E6-46E3-150CF5AFD16D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B5B891F5-D26E-45F9-A3C9-7361489C7ABE}
+	EndGlobalSection
+EndGlobal
